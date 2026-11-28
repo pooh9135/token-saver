@@ -1,0 +1,7 @@
+{
+  "name": "token-saver",
+  "version": "0.1.0",
+  "description": "Says when a conversation has grown long and offers to compact it, and shortens long shell output",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

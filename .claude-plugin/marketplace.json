@@ -1,0 +1,5 @@
+{
+  "name": "my-mods-token-saver",
+  "owner": { "name": "pooh9135" },
+  "plugins": [{ "name": "token-saver", "source": "./" }]
+}
